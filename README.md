@@ -7,6 +7,7 @@ A modern Android application that displays product details from the [Klinq](http
 <p align="center">
   <img src="screenshots/screen1.png" width="280" alt="Product Detail Screen 1" />
   <img src="screenshots/screen2.png" width="280" alt="Product Detail Screen 2" />
+  <img src="screenshots/screen3.png" width="280" alt="Product Detail Screen 3" />
 </p>
 
 *(Add your screenshots in the `screenshots/` folder)*
