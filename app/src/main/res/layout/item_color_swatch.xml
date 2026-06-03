@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:padding="5dp">
+
+    <!-- Selection ring — toggled visible/invisible in adapter -->
+    <View
+        android:id="@+id/viewSelectionRing"
+        android:layout_width="68dp"
+        android:layout_height="68dp"
+        android:layout_gravity="center"
+        android:background="@drawable/bg_swatch_ring_selected"
+        android:visibility="invisible" />
+
+    <!-- Circular swatch image -->
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/ivColorSwatch"
+        android:layout_width="58dp"
+        android:layout_height="58dp"
+        android:layout_gravity="center"
+        android:layout_margin="5dp"
+        android:scaleType="centerCrop"
+        android:contentDescription="Color option"
+        app:shapeAppearanceOverlay="@style/ShapeAppearanceOverlay.CircleImageView" />
+
+</FrameLayout>
